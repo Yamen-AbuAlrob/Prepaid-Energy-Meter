@@ -63,7 +63,7 @@ Press the button on **RB0** to switch between the two modes. Every switch clears
 
 ### Mode 2: Energy Meter
 
-- **Line 1:** `Av:xxxmWh I:xxxmA` (available energy and current)
+- **Line 1:** `A:xxxmWh I:xxxmA` (available energy and current)
 - **Line 2:** `U:xxxmWh OK` or `U:xxxmWh CUT` (used energy and relay state)
 - Measurement runs every 200 ms.
 - When used energy reaches the limit:
